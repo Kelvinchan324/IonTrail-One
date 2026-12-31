@@ -1,8 +1,8 @@
-﻿<div align="center">
+<div align="center">
 
 # IonTrail One — Pocketable Radiation Counter
 
-*An open ESP32-C3 Geiger-Müller & environmental radiation monitor designed to be explored, extended, and made your own.*
+*An open ESP32-C3 Geiger–Müller & environmental radiation monitor designed to be explored, extended, and made your own.*
 
 [![QUICK START](https://img.shields.io/badge/SDK-QUICK%20START-0EA5E9?style=for-the-badge)](docs/quickstart.md)
 [![HARDWARE](https://img.shields.io/badge/TARGET-ESP32--C3%20%C2%B7%20SEN0463-10B981?style=for-the-badge&logo=espressif&logoColor=white)](docs/hardware.md)
@@ -104,7 +104,7 @@ OLED pixel/layout validation; the lesson includes a separate pending bench recor
 
 ## See the invisible environment
 
-IonTrail One is a planned consumer environmental instrument built around a Geiger?羹ller tube, an ESP32-C3, and temperature/humidity sensing. Its river-pebble enclosure uses a smoked transparent back to reveal the tube and custom PCB, while a structural loop lets it travel on a bag or lanyard.
+IonTrail One is a planned consumer environmental instrument built around a Geiger–Müller tube, an ESP32-C3, and temperature/humidity sensing. Its river-pebble enclosure uses a smoked transparent back to reveal the tube and custom PCB, while a structural loop lets it travel on a bag or lanyard.
 
 The product is designed for home science, STEM learning, makers, collectors, and people curious about the world around them. CPM/CPS is the primary radiation measurement; environmental readings provide context for experiments and logged observations.
 
@@ -114,7 +114,7 @@ The product is designed for home science, STEM learning, makers, collectors, and
 
 | Principle | What it means |
 | --- | --- |
-| Understandable | The main screen explains the current count rate without presenting an unverified ?afe/unsafe??judgement. |
+| Understandable | The main screen explains the current count rate without presenting an unverified “safe/unsafe” judgement. |
 | Customizable | The public SDK exposes count events, CPM, environmental readings, alarms, logging, and display hooks. |
 | Repairable | A screwed enclosure, replaceable subassemblies, test points, and versioned hardware documentation are preferred. |
 | Honest | Dose-rate estimates remain optional and require tube-specific calibration data supplied by the user or manufacturer. |
@@ -185,7 +185,7 @@ void loop() {
 - Tube-specific calibration profiles
 - Power-saving and sampling strategies
 
-The initial library deliberately does **not** make a universal CPM-to-繕Sv/h conversion. See [calibration and claims](docs/safety.md).
+The initial library deliberately does **not** make a universal CPM-to-μSv/h conversion. See [calibration and claims](docs/safety.md).
 
 ## Start developing
 
@@ -207,17 +207,17 @@ See the [quick-start guide](docs/quickstart.md) before connecting any GM high-vo
 
 ```text
 IonTrail-One/
-??? include/                 Board-level pin configuration
-??? lib/IonTrail/            Reusable SDK library
-??? src/                     Reference firmware application
-??? examples/                Customer customization examples
-??? docs/                    Product, hardware and SDK documentation
-??? platformio.ini           Reproducible ESP32-C3 build
-??? CONTRIBUTING.md          Contribution workflow
-??? LICENSE                  MIT SDK licence
+├── include/                 Board-level pin configuration
+├── lib/IonTrail/            Reusable SDK library
+├── src/                     Reference firmware application
+├── examples/                Customer customization examples
+├── docs/                    Product, hardware and SDK documentation
+├── platformio.ini           Reproducible ESP32-C3 build
+├── CONTRIBUTING.md          Contribution workflow
+└── LICENSE                  MIT SDK licence
 ```
 
-The static product site is ready in `docs/`. To publish it at `kelvinchan324.github.io/IonTrail-One`, enable **Settings ??Pages ??Build and deployment ??GitHub Actions** once; the included workflow handles later deployments.
+The static product site is ready in `docs/`. To publish it at `kelvinchan324.github.io/IonTrail-One`, enable **Settings → Pages → Build and deployment → GitHub Actions** once; the included workflow handles later deployments.
 
 ## Safety boundary
 
