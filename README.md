@@ -4,12 +4,12 @@
 
 *An open ESP32-C3 Geiger–Müller & environmental radiation monitor designed to be explored, extended, and made your own.*
 
+[![FYP RESEARCH PAPER](https://img.shields.io/badge/FYP%20PAPER-HKUST%202025%20PDF-EF4444?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](paper/hkust-multifunctional-radiation-monitoring-2025.pdf)
 [![QUICK START](https://img.shields.io/badge/SDK-QUICK%20START-0EA5E9?style=for-the-badge)](docs/quickstart.md)
 [![HARDWARE](https://img.shields.io/badge/TARGET-ESP32--C3%20%C2%B7%20SEN0463-10B981?style=for-the-badge&logo=espressif&logoColor=white)](docs/hardware.md)
-[![MANUAL](https://img.shields.io/badge/EVT--A-ENGINEERING%20MANUAL-F59E0B?style=for-the-badge)](docs/engineering.md)
 <br/>
+[![MANUAL](https://img.shields.io/badge/EVT--A-ENGINEERING%20MANUAL-F59E0B?style=for-the-badge)](docs/engineering.md)
 [![CUSTOMIZATION](https://img.shields.io/badge/GUIDE-CUSTOMIZATION-7C3AED?style=for-the-badge)](docs/customization.md)
-[![PRODUCT PAGE](https://img.shields.io/badge/PRODUCT%20PAGE-HTML%20SOURCE-334155?style=for-the-badge)](docs/index.html)
 [![LICENSE](https://img.shields.io/badge/SDK%20LICENSE-MIT-3B82F6?style=for-the-badge)](LICENSE)
 
 <br/>
@@ -17,6 +17,21 @@
 <img src="docs/assets/iontrail-concepts.png" alt="IonTrail One enclosure study" width="920">
 
 </div>
+
+---
+
+## Research Paper (HKUST Final Year Project, 2025)
+
+> **The Multifunctional Indoors Radiation Monitoring System: A Simple Physics Project for General Environmental and Radiation Measurements**  
+> *Chan Chi Kit (Kelvin Chan) — BSc Physics Final Year Project, HKUST, May 15, 2025*  
+> Supervisors: Prof. Cheung Man Fung (Department of Physics, HKUST) & Prof. Woo Kam Tim (Department of Electronic & Computer Engineering, HKUST)  
+> **[Read Full Paper (PDF, 23 pages)](paper/hkust-multifunctional-radiation-monitoring-2025.pdf)**
+
+**Summary & Key Highlights:**  
+IonTrail One builds directly on this HKUST Final Year Project, which developed a portable, multifunctional radiation dosimeter combining **Geiger–Müller counters** (M4011 / SBM20), a **plastic scintillator + SiPM detector**, environmental sensors (temperature, humidity, pressure), GPS logging, and wireless telemetry:
+- **GM Counter & Dose Calibration:** Calibrated against the Hong Kong Observatory (HKO) *"Gamma-Go"* reference instrument (within `0.2 μSv/hr`), achieving consistent `40–50 CPM` background response and overlapping Cs-137 gamma dose-rate curves across both GM and scintillator channels.
+- **Gamma Energy Spectroscopy (`Co-60`, `Cs-137`, `Na-22`, `Ba-133`):** Established a linear endpoint-channel-to-energy calibration (`Energy = 0.021 × Channel − 0.2788`, $R^2 = 0.9476$) capable of separating mixed `Co-60 + Cs-137` composite spectra.
+- **Directional Source Localization:** Dual-stepper yaw (`0°–180°`) and linear-rail (`10 cm`) scanning exploiting the rectangular scintillator's angular flux profile (dropping to `~37.5%` at `90°` edge-on) for sub-`5°` source direction estimation.
 
 ---
 
@@ -212,6 +227,7 @@ IonTrail-One/
 ├── src/                     Reference firmware application
 ├── examples/                Customer customization examples
 ├── docs/                    Product, hardware and SDK documentation
+├── paper/                   HKUST 2025 Final Year Project paper (23-page PDF)
 ├── platformio.ini           Reproducible ESP32-C3 build
 ├── CONTRIBUTING.md          Contribution workflow
 └── LICENSE                  MIT SDK licence
