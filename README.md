@@ -1,11 +1,35 @@
+﻿<p align="center">
+  <img src="docs/assets/iontrail-concepts.png" alt="IonTrail One enclosure study" width="920">
+</p>
+
+<p align="center">
+  <strong>IonTrail One</strong><br>
+  A pocketable environmental radiation counter designed to be explored, extended, and made your own.
+</p>
+
+<p align="center">
+  <a href="docs/index.html"><strong>Product-page source</strong></a> 繚
+  <a href="docs/quickstart.md">SDK quick start</a> 繚
+  <a href="docs/hardware.md">Hardware architecture</a> 繚
+  <a href="docs/customization.md">Customization guide</a>
+</p>
+
+<p align="center">
+  <img alt="Project status" src="https://img.shields.io/badge/status-EVT%20planning-ee8a3b">
+  <img alt="Target" src="https://img.shields.io/badge/target-ESP32--C3-222222">
+  <img alt="SDK license" src="https://img.shields.io/badge/SDK-MIT-blue">
+</p>
+
+---
+
 ## EVT-A build and teaching manual (5 October 2026)
 
 The runnable draft is a **USB-powered ESP32-C3 counter with a guarded SEN0463,
 SHT40 and SSD1306 display**. Its 170 x 100 mm bench fixture is a development step;
 the pocket battery product below remains a future design.
 
-[Engineering manual](docs/engineering.md) · [BOM](hardware/BOM.md) ·
-[Wiring schematic](hardware/schematic.svg) · [Placement drawing](mechanical/placement.svg) ·
+[Engineering manual](docs/engineering.md) 繚 [BOM](hardware/BOM.md) 繚
+[Wiring schematic](hardware/schematic.svg) 繚 [Placement drawing](mechanical/placement.svg) 繚
 [STEP draft](mechanical/layout-draft.step)
 
 1. Confirm the exact C3 board, OLED pin order and 3.3 V signal levels against the
@@ -78,33 +102,11 @@ It covers missing/failed climate reads, delayed I/O, reset timing and counter
 startup failure. This is simulated behavior coverage, not a physical bus test or
 OLED pixel/layout validation; the lesson includes a separate pending bench record.
 
-<p align="center">
-  <img src="docs/assets/iontrail-concepts.png" alt="IonTrail One enclosure study" width="920">
-</p>
-
-<p align="center">
-  <strong>IonTrail One</strong><br>
-  A pocketable environmental radiation counter designed to be explored, extended, and made your own.
-</p>
-
-<p align="center">
-  <a href="docs/index.html"><strong>Product-page source</strong></a> ·
-  <a href="docs/quickstart.md">SDK quick start</a> ·
-  <a href="docs/hardware.md">Hardware architecture</a> ·
-  <a href="docs/customization.md">Customization guide</a>
-</p>
-
-<p align="center">
-  <img alt="Project status" src="https://img.shields.io/badge/status-EVT%20planning-ee8a3b">
-  <img alt="Target" src="https://img.shields.io/badge/target-ESP32--C3-222222">
-  <img alt="SDK license" src="https://img.shields.io/badge/SDK-MIT-blue">
-</p>
-
 ---
 
 ## See the invisible environment
 
-IonTrail One is a planned consumer environmental instrument built around a Geiger–Müller tube, an ESP32-C3, and temperature/humidity sensing. Its river-pebble enclosure uses a smoked transparent back to reveal the tube and custom PCB, while a structural loop lets it travel on a bag or lanyard.
+IonTrail One is a planned consumer environmental instrument built around a Geiger?羹ller tube, an ESP32-C3, and temperature/humidity sensing. Its river-pebble enclosure uses a smoked transparent back to reveal the tube and custom PCB, while a structural loop lets it travel on a bag or lanyard.
 
 The product is designed for home science, STEM learning, makers, collectors, and people curious about the world around them. CPM/CPS is the primary radiation measurement; environmental readings provide context for experiments and logged observations.
 
@@ -114,7 +116,7 @@ The product is designed for home science, STEM learning, makers, collectors, and
 
 | Principle | What it means |
 | --- | --- |
-| Understandable | The main screen explains the current count rate without presenting an unverified “safe/unsafe” judgement. |
+| Understandable | The main screen explains the current count rate without presenting an unverified ?afe/unsafe??judgement. |
 | Customizable | The public SDK exposes count events, CPM, environmental readings, alarms, logging, and display hooks. |
 | Repairable | A screwed enclosure, replaceable subassemblies, test points, and versioned hardware documentation are preferred. |
 | Honest | Dose-rate estimates remain optional and require tube-specific calibration data supplied by the user or manufacturer. |
@@ -185,7 +187,7 @@ void loop() {
 - Tube-specific calibration profiles
 - Power-saving and sampling strategies
 
-The initial library deliberately does **not** make a universal CPM-to-µSv/h conversion. See [calibration and claims](docs/safety.md).
+The initial library deliberately does **not** make a universal CPM-to-繕Sv/h conversion. See [calibration and claims](docs/safety.md).
 
 ## Start developing
 
@@ -207,17 +209,17 @@ See the [quick-start guide](docs/quickstart.md) before connecting any GM high-vo
 
 ```text
 IonTrail-One/
-├── include/                 Board-level pin configuration
-├── lib/IonTrail/            Reusable SDK library
-├── src/                     Reference firmware application
-├── examples/                Customer customization examples
-├── docs/                    Product, hardware and SDK documentation
-├── platformio.ini           Reproducible ESP32-C3 build
-├── CONTRIBUTING.md          Contribution workflow
-└── LICENSE                  MIT SDK licence
+??? include/                 Board-level pin configuration
+??? lib/IonTrail/            Reusable SDK library
+??? src/                     Reference firmware application
+??? examples/                Customer customization examples
+??? docs/                    Product, hardware and SDK documentation
+??? platformio.ini           Reproducible ESP32-C3 build
+??? CONTRIBUTING.md          Contribution workflow
+??? LICENSE                  MIT SDK licence
 ```
 
-The static product site is ready in `docs/`. To publish it at `kelvinchan324.github.io/IonTrail-One`, enable **Settings → Pages → Build and deployment → GitHub Actions** once; the included workflow handles later deployments.
+The static product site is ready in `docs/`. To publish it at `kelvinchan324.github.io/IonTrail-One`, enable **Settings ??Pages ??Build and deployment ??GitHub Actions** once; the included workflow handles later deployments.
 
 ## Safety boundary
 
@@ -232,3 +234,4 @@ Issues, documentation improvements, display themes, sensor integrations, transla
 ## Licence
 
 The SDK and repository content are available under the [MIT License](LICENSE). Product names and logos are not granted for use as trademarks. Third-party libraries and hardware modules retain their own licences and terms.
+
