@@ -1,24 +1,22 @@
-﻿<p align="center">
-  <img src="docs/assets/iontrail-concepts.png" alt="IonTrail One enclosure study" width="920">
-</p>
+﻿<div align="center">
 
-<p align="center">
-  <strong>IonTrail One</strong><br>
-  A pocketable environmental radiation counter designed to be explored, extended, and made your own.
-</p>
+# IonTrail One — Pocketable Radiation Counter
 
-<p align="center">
-  <a href="docs/index.html"><strong>Product-page source</strong></a> 繚
-  <a href="docs/quickstart.md">SDK quick start</a> 繚
-  <a href="docs/hardware.md">Hardware architecture</a> 繚
-  <a href="docs/customization.md">Customization guide</a>
-</p>
+*An open ESP32-C3 Geiger-Müller & environmental radiation monitor designed to be explored, extended, and made your own.*
 
-<p align="center">
-  <img alt="Project status" src="https://img.shields.io/badge/status-EVT%20planning-ee8a3b">
-  <img alt="Target" src="https://img.shields.io/badge/target-ESP32--C3-222222">
-  <img alt="SDK license" src="https://img.shields.io/badge/SDK-MIT-blue">
-</p>
+[![QUICK START](https://img.shields.io/badge/SDK-QUICK%20START-0EA5E9?style=for-the-badge)](docs/quickstart.md)
+[![HARDWARE](https://img.shields.io/badge/TARGET-ESP32--C3%20%C2%B7%20SEN0463-10B981?style=for-the-badge&logo=espressif&logoColor=white)](docs/hardware.md)
+[![MANUAL](https://img.shields.io/badge/EVT--A-ENGINEERING%20MANUAL-F59E0B?style=for-the-badge)](docs/engineering.md)
+<br/>
+[![CUSTOMIZATION](https://img.shields.io/badge/GUIDE-CUSTOMIZATION-7C3AED?style=for-the-badge)](docs/customization.md)
+[![PRODUCT PAGE](https://img.shields.io/badge/PRODUCT%20PAGE-HTML%20SOURCE-334155?style=for-the-badge)](docs/index.html)
+[![LICENSE](https://img.shields.io/badge/SDK%20LICENSE-MIT-3B82F6?style=for-the-badge)](LICENSE)
+
+<br/>
+
+<img src="docs/assets/iontrail-concepts.png" alt="IonTrail One enclosure study" width="920">
+
+</div>
 
 ---
 
@@ -28,8 +26,8 @@ The runnable draft is a **USB-powered ESP32-C3 counter with a guarded SEN0463,
 SHT40 and SSD1306 display**. Its 170 x 100 mm bench fixture is a development step;
 the pocket battery product below remains a future design.
 
-[Engineering manual](docs/engineering.md) 繚 [BOM](hardware/BOM.md) 繚
-[Wiring schematic](hardware/schematic.svg) 繚 [Placement drawing](mechanical/placement.svg) 繚
+[Engineering manual](docs/engineering.md) · [BOM](hardware/BOM.md) ·
+[Wiring schematic](hardware/schematic.svg) · [Placement drawing](mechanical/placement.svg) ·
 [STEP draft](mechanical/layout-draft.step)
 
 1. Confirm the exact C3 board, OLED pin order and 3.3 V signal levels against the
